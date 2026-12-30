@@ -25,3 +25,7 @@ Thumbs.db
 
 # Local notes (superseded by README "Building a standalone app")
 rebuild.md
+
+# Local shortcut to the parent research project (odd_viscosity/); drive-layout specific,
+# not part of the published code.
+/_project
