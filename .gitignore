@@ -14,6 +14,7 @@ run_app.spec
 
 # OS / editor
 .DS_Store
+._*
 Thumbs.db
 .idea/
 .vscode/
